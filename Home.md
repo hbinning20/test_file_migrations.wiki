@@ -1,1 +1,1 @@
-Welcome to the test_file_migrations wiki!
+Welcome to the test_migration wiki!
